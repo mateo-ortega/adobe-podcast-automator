@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Chrome persistent session — contains cookies and Adobe login
+.browser_profile/
+
+# Runtime state
+.temp_enhance/
+python_cmd.txt
+
+# Output videos
+enhanced/
+
+# Logs and error screenshots
+enhance_log.txt
+error_*.png
+
+# Video files (input media — not part of the project source)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.wav
+!test_audio.wav
+
+# OS
+Thumbs.db
+.DS_Store
