@@ -27,9 +27,10 @@ def enhance_audio(audio_input: Path, audio_output: Path) -> bool:
     BROWSER_PROFILE.mkdir(exist_ok=True)
 
     with sync_playwright() as p:
+        # Linux: usamos el Chromium que descarga Playwright (no hay Google Chrome
+        # del sistema). Sin "channel" -> Playwright resuelve su Chromium bundled.
         context = p.chromium.launch_persistent_context(
             user_data_dir=str(BROWSER_PROFILE),
-            channel="chrome",
             headless=False,
             accept_downloads=True,
             downloads_path=str(audio_output.parent),
